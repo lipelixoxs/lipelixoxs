@@ -4,6 +4,8 @@
 
 Interesse em desenvolvimento de software, bancos de dados e infraestrutura de TI. Busco oportunidades de estágio e início de carreira, aplicando os conhecimentos da formação técnica em projetos práticos.
 
+**[Site do portfólio](https://lipelixoxs.github.io/lipelixoxs/)**
+
 ## Competências
 
 | Área | Tecnologias estudadas |
